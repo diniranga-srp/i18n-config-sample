@@ -21,7 +21,7 @@ public class I18nConfig {
         source.setBasename("classpath:i18n/messages");
         source.setDefaultEncoding("UTF-8");
         source.setFallbackToSystemLocale(false);
-        source.setCacheSeconds(3600); // prod-safe
+        source.setCacheSeconds(3600);
 
         return source;
     }

@@ -1,6 +1,5 @@
 package com.example.i18n;
 
-import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
